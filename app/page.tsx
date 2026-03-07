@@ -1,11 +1,35 @@
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
-      {/* Subtle wave decoration */}
-      <div className="fixed bottom-0 left-0 right-0 pointer-events-none overflow-hidden">
-        <svg className="w-full opacity-[0.04]" viewBox="0 0 1440 320" preserveAspectRatio="none">
-          <path fill="#0ea5e9" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z">
-            <animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z;M0,192L48,208C96,224,192,256,288,261.3C384,267,480,245,576,224C672,203,768,181,864,181.3C960,181,1056,203,1152,213.3C1248,224,1344,224,1392,224L1440,224L1440,320L0,320Z;M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z" />
+      {/* Animated wave background — multiple layers */}
+      <div className="fixed inset-0 pointer-events-none overflow-hidden">
+        {/* Top wave — subtle */}
+        <svg className="absolute top-0 w-full opacity-[0.06]" viewBox="0 0 1440 200" preserveAspectRatio="none" style={{height: '200px'}}>
+          <path fill="url(#topwave)" d="M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z">
+            <animate attributeName="d" dur="15s" repeatCount="indefinite" values="M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z;M0,60L60,70C120,80,240,100,360,113.3C480,127,600,133,720,120C840,107,960,73,1080,66.7C1200,60,1320,80,1380,90L1440,100L1440,0L0,0Z;M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z" />
+          </path>
+          <defs><linearGradient id="topwave" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#06b6d4" /><stop offset="100%" stopColor="#3b82f6" /></linearGradient></defs>
+        </svg>
+
+        {/* Middle wave */}
+        <svg className="absolute top-1/3 w-full opacity-[0.04]" viewBox="0 0 1440 100" preserveAspectRatio="none" style={{height: '150px'}}>
+          <path fill="#0ea5e9" d="M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z">
+            <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z;M0,50L80,55C160,60,320,70,480,65C640,60,800,40,960,35C1120,30,1280,40,1360,45L1440,50L1440,100L0,100Z;M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z" />
+          </path>
+        </svg>
+
+        {/* Bottom wave — stronger */}
+        <svg className="absolute bottom-0 w-full opacity-[0.08]" viewBox="0 0 1440 320" preserveAspectRatio="none" style={{height: '250px'}}>
+          <path fill="url(#btmwave)" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z">
+            <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z;M0,192L48,208C96,224,192,256,288,261.3C384,267,480,245,576,224C672,203,768,181,864,181.3C960,181,1056,203,1152,213.3C1248,224,1344,224,1392,224L1440,224L1440,320L0,320Z;M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z" />
+          </path>
+          <defs><linearGradient id="btmwave" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#0ea5e9" /><stop offset="50%" stopColor="#06b6d4" /><stop offset="100%" stopColor="#14b8a6" /></linearGradient></defs>
+        </svg>
+
+        {/* Second bottom wave */}
+        <svg className="absolute bottom-0 w-full opacity-[0.05]" viewBox="0 0 1440 320" preserveAspectRatio="none" style={{height: '200px'}}>
+          <path fill="#3b82f6" d="M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z">
+            <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z;M0,160L48,176C96,192,192,224,288,245.3C384,267,480,277,576,272C672,267,768,245,864,229.3C960,213,1056,203,1152,208C1248,213,1344,235,1392,245.3L1440,256L1440,320L0,320Z;M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z" />
           </path>
         </svg>
       </div>
@@ -68,9 +92,9 @@ export default function Home() {
             { n: "50K+", l: "Lines of code" },
             { n: "∞", l: "Ambition" },
           ].map((s) => (
-            <div key={s.l}>
+            <div key={s.l} className="bg-gradient-to-b from-cyan-50/50 to-white rounded-xl border border-cyan-100/50 p-5">
               <div className="text-3xl font-bold text-gray-900">{s.n}</div>
-              <div className="text-sm text-gray-400 mt-1">{s.l}</div>
+              <div className="text-sm text-cyan-600/60 mt-1">{s.l}</div>
             </div>
           ))}
         </div>
@@ -113,8 +137,8 @@ export default function Home() {
             </div>
           </div>
           <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-2xl bg-gradient-to-br from-cyan-50 via-blue-50 to-teal-50 border border-cyan-100 flex items-center justify-center">
-              <span className="text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-cyan-500 to-blue-600">
+            <div className="w-64 h-64 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-2xl shadow-cyan-500/30">
+              <span className="text-6xl font-bold text-white">
                 BD
               </span>
             </div>
