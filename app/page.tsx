@@ -1,36 +1,16 @@
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
-      {/* Animated wave background — multiple layers */}
-      <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        {/* Top wave — subtle */}
-        <svg className="absolute top-0 w-full opacity-[0.06]" viewBox="0 0 1440 200" preserveAspectRatio="none" style={{height: '200px'}}>
-          <path fill="url(#topwave)" d="M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z">
-            <animate attributeName="d" dur="15s" repeatCount="indefinite" values="M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z;M0,60L60,70C120,80,240,100,360,113.3C480,127,600,133,720,120C840,107,960,73,1080,66.7C1200,60,1320,80,1380,90L1440,100L1440,0L0,0Z;M0,100L60,90C120,80,240,60,360,66.7C480,73,600,107,720,120C840,133,960,127,1080,113.3C1200,100,1320,80,1380,70L1440,60L1440,0L0,0Z" />
+      {/* Wave between hero and stats */}
+      <div className="relative -mt-1 pointer-events-none">
+        <svg className="w-full" viewBox="0 0 1440 120" preserveAspectRatio="none" style={{height: '80px', display: 'block'}}>
+          <path fill="url(#w1)" opacity="0.15" d="M0,60L48,55C96,50,192,40,288,43.3C384,47,480,63,576,70C672,77,768,73,864,63.3C960,53,1056,37,1152,33.3C1248,30,1344,40,1392,45L1440,50L1440,120L0,120Z">
+            <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0,60L48,55C96,50,192,40,288,43.3C384,47,480,63,576,70C672,77,768,73,864,63.3C960,53,1056,37,1152,33.3C1248,30,1344,40,1392,45L1440,50L1440,120L0,120Z;M0,50L48,45C96,40,192,30,288,33.3C384,37,480,53,576,63.3C672,73,768,77,864,70C960,63,1056,47,1152,43.3C1248,40,1344,50,1392,55L1440,60L1440,120L0,120Z;M0,60L48,55C96,50,192,40,288,43.3C384,47,480,63,576,70C672,77,768,73,864,63.3C960,53,1056,37,1152,33.3C1248,30,1344,40,1392,45L1440,50L1440,120L0,120Z" />
           </path>
-          <defs><linearGradient id="topwave" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#06b6d4" /><stop offset="100%" stopColor="#3b82f6" /></linearGradient></defs>
-        </svg>
-
-        {/* Middle wave */}
-        <svg className="absolute top-1/3 w-full opacity-[0.04]" viewBox="0 0 1440 100" preserveAspectRatio="none" style={{height: '150px'}}>
-          <path fill="#0ea5e9" d="M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z">
-            <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z;M0,50L80,55C160,60,320,70,480,65C640,60,800,40,960,35C1120,30,1280,40,1360,45L1440,50L1440,100L0,100Z;M0,50L80,45C160,40,320,30,480,35C640,40,800,60,960,65C1120,70,1280,60,1360,55L1440,50L1440,100L0,100Z" />
+          <path fill="url(#w1)" opacity="0.08" d="M0,80L60,75C120,70,240,60,360,55C480,50,600,50,720,56.7C840,63,960,77,1080,80C1200,83,1320,77,1380,73.3L1440,70L1440,120L0,120Z">
+            <animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0,80L60,75C120,70,240,60,360,55C480,50,600,50,720,56.7C840,63,960,77,1080,80C1200,83,1320,77,1380,73.3L1440,70L1440,120L0,120Z;M0,70L60,73.3C120,77,240,83,360,80C480,77,600,63,720,56.7C840,50,960,50,1080,55C1200,60,1320,70,1380,75L1440,80L1440,120L0,120Z;M0,80L60,75C120,70,240,60,360,55C480,50,600,50,720,56.7C840,63,960,77,1080,80C1200,83,1320,77,1380,73.3L1440,70L1440,120L0,120Z" />
           </path>
-        </svg>
-
-        {/* Bottom wave — stronger */}
-        <svg className="absolute bottom-0 w-full opacity-[0.08]" viewBox="0 0 1440 320" preserveAspectRatio="none" style={{height: '250px'}}>
-          <path fill="url(#btmwave)" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z">
-            <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z;M0,192L48,208C96,224,192,256,288,261.3C384,267,480,245,576,224C672,203,768,181,864,181.3C960,181,1056,203,1152,213.3C1248,224,1344,224,1392,224L1440,224L1440,320L0,320Z;M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,208C1248,192,1344,192,1392,192L1440,192L1440,320L0,320Z" />
-          </path>
-          <defs><linearGradient id="btmwave" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#0ea5e9" /><stop offset="50%" stopColor="#06b6d4" /><stop offset="100%" stopColor="#14b8a6" /></linearGradient></defs>
-        </svg>
-
-        {/* Second bottom wave */}
-        <svg className="absolute bottom-0 w-full opacity-[0.05]" viewBox="0 0 1440 320" preserveAspectRatio="none" style={{height: '200px'}}>
-          <path fill="#3b82f6" d="M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z">
-            <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z;M0,160L48,176C96,192,192,224,288,245.3C384,267,480,277,576,272C672,267,768,245,864,229.3C960,213,1056,203,1152,208C1248,213,1344,235,1392,245.3L1440,256L1440,320L0,320Z;M0,256L48,245.3C96,235,192,213,288,208C384,203,480,213,576,229.3C672,245,768,267,864,272C960,277,1056,267,1152,245.3C1248,224,1344,192,1392,176L1440,160L1440,320L0,320Z" />
-          </path>
+          <defs><linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#06b6d4" /><stop offset="50%" stopColor="#0ea5e9" /><stop offset="100%" stopColor="#3b82f6" /></linearGradient></defs>
         </svg>
       </div>
 
@@ -145,6 +125,17 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Wave before footer */}
+      <div className="relative pointer-events-none">
+        <svg className="w-full" viewBox="0 0 1440 120" preserveAspectRatio="none" style={{height: '80px', display: 'block'}}>
+          <path fill="url(#w2)" opacity="0.12" d="M0,40L80,50C160,60,320,80,480,83.3C640,87,800,73,960,63.3C1120,53,1280,47,1360,43.3L1440,40L1440,120L0,120Z">
+            <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0,40L80,50C160,60,320,80,480,83.3C640,87,800,73,960,63.3C1120,53,1280,47,1360,43.3L1440,40L1440,120L0,120Z;M0,40L80,43.3C160,47,320,53,480,63.3C640,73,800,87,960,83.3C1120,80,1280,60,1360,50L1440,40L1440,120L0,120Z;M0,40L80,50C160,60,320,80,480,83.3C640,87,800,73,960,63.3C1120,53,1280,47,1360,43.3L1440,40L1440,120L0,120Z" />
+          </path>
+          <path fill="url(#w2)" opacity="0.06" d="M0,60L60,55C120,50,240,40,360,43.3C480,47,600,63,720,66.7C840,70,960,60,1080,53.3C1200,47,1320,43,1380,41.7L1440,40L1440,120L0,120Z" />
+          <defs><linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stopColor="#0ea5e9" /><stop offset="100%" stopColor="#14b8a6" /></linearGradient></defs>
+        </svg>
+      </div>
 
       {/* Footer */}
       <footer className="relative py-8 px-6 border-t border-gray-100">
