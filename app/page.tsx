@@ -1,4 +1,5 @@
-const products = [
+// Products hidden for now — will be revealed later
+const _products = [
   {
     name: "Inversaly",
     desc: "Duolingo for investing. Learn stocks, ETFs, and crypto through gamified lessons.",
