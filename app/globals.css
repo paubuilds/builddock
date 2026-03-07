@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 body {
-  background: #0a1628;
-  color: #fafafa;
+  background: #ffffff;
+  color: #0a1628;
 }
 
 @keyframes fadeIn {
@@ -19,4 +19,3 @@ body {
 .animate-fade-in-delay-1 { animation-delay: 0.1s; opacity: 0; }
 .animate-fade-in-delay-2 { animation-delay: 0.2s; opacity: 0; }
 .animate-fade-in-delay-3 { animation-delay: 0.3s; opacity: 0; }
-.animate-fade-in-delay-4 { animation-delay: 0.4s; opacity: 0; }
