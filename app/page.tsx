@@ -12,9 +12,7 @@ export default function Home() {
       {/* Nav */}
       <nav className="relative z-10 max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-black text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
-            B
-          </div>
+          <img src="/logo.jpg" alt="BuildDock" className="w-9 h-9 rounded-lg object-contain" />
           <span className="font-bold text-lg text-black">BuildDock</span>
         </div>
         <div className="flex items-center gap-6">
@@ -28,6 +26,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 max-w-5xl mx-auto px-6 pt-24 pb-16 text-center">
+        <img src="/logo.jpg" alt="BuildDock" className="w-24 h-24 mx-auto mb-6 drop-shadow-xl" />
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
           <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
           Shipping from the garage
