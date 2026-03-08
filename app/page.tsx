@@ -83,28 +83,46 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8">
             <div className="space-y-4 text-white/70">
               <p>
-                BuildDock is the studio behind everything I ship. Every product starts with a real problem,
-                gets built with AI-assisted development, and ships as fast as possible.
+                BuildDock is a one-person software company. No team. No investors. No office.
+                Just one founder, a laptop, and a lot of caffeine.
               </p>
               <p>
-                I&apos;m Pau García — 20 years old, studying law in Barcelona, building software on the side.
-                I believe the barrier to building has never been lower, and the only thing stopping most people is starting.
+                I&apos;m Pau García — 20 years old, studying law in Barcelona. While most people my age
+                are figuring out what to do, I&apos;m already shipping products and learning what works by doing it.
               </p>
               <p>
-                I document everything — the wins, the failures, the numbers. If you&apos;re building too, let&apos;s connect.
+                Every product at BuildDock starts the same way: a real problem that real people have.
+                I build fast, ship fast, and iterate based on what users actually need — not what looks good
+                on a pitch deck.
+              </p>
+              <p>
+                I use AI as my development team. What used to take a team of 5 engineers months,
+                I can ship in weeks. That&apos;s the unfair advantage of building in 2026.
+              </p>
+              <p>
+                The mission is simple: build a portfolio of software products that solve real problems
+                and generate revenue. No venture capital needed. No permission required.
               </p>
             </div>
             <div>
-              <h3 className="font-bold mb-4">Stack</h3>
-              <div className="flex flex-wrap gap-2">
+              <h3 className="font-bold mb-4">How I build</h3>
+              <div className="flex flex-wrap gap-2 mb-6">
                 {['React Native', 'Next.js', 'TypeScript', 'Python', 'Supabase', 'Stripe', 'AI/LLMs', 'Expo', 'Tailwind', 'Node.js', 'Vercel'].map(t => (
                   <span key={t} className="bg-white/15 text-white/80 px-3 py-1.5 rounded-full text-sm font-medium">{t}</span>
                 ))}
               </div>
+              <h3 className="font-bold mb-3">The philosophy</h3>
+              <ul className="space-y-2 text-white/70 text-sm">
+                <li>→ Ship first, polish later</li>
+                <li>→ Revenue over vanity metrics</li>
+                <li>→ One person can outship a team</li>
+                <li>→ Build in public, learn in public</li>
+                <li>→ If it doesn&apos;t make money, it&apos;s a hobby</li>
+              </ul>
               <div className="flex items-center gap-4 mt-8">
                 <a href="https://x.com/paublds" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
                 <span className="text-white/20">·</span>
-                <a href="https://paubuilds.com" target="_blank" className="text-sm text-white/60 hover:text-white transition">Portfolio</a>
+                <a href="https://paubuilds.com" target="_blank" className="text-sm text-white/60 hover:text-white transition">Meet the founder</a>
                 <span className="text-white/20">·</span>
                 <a href="https://github.com/paubuilds" target="_blank" className="text-sm text-white/60 hover:text-white transition">GitHub</a>
               </div>
