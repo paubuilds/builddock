@@ -26,7 +26,6 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 max-w-5xl mx-auto px-6 pt-24 pb-16 text-center">
-        <img src="/logo.jpg" alt="BuildDock" className="w-24 h-24 mx-auto mb-6 drop-shadow-xl" />
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
           <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
           Shipping from the garage
@@ -42,7 +41,7 @@ export default function Home() {
           <a href="#products" className="text-white font-semibold px-7 py-3.5 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 8px 30px rgba(37,99,235,0.35)'}}>
             View Products →
           </a>
-          <a href="https://twitter.com/paubuilds" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
+          <a href="https://twitter.com/paublds" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
             Follow the journey
           </a>
         </div>
@@ -103,7 +102,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="flex items-center gap-4 mt-8">
-                <a href="https://x.com/paubuilds" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
+                <a href="https://x.com/paublds" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
                 <span className="text-white/20">·</span>
                 <a href="https://paubuilds.com" target="_blank" className="text-sm text-white/60 hover:text-white transition">Portfolio</a>
                 <span className="text-white/20">·</span>
