@@ -1,175 +1,123 @@
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-[#0b1d3a] via-[#0c2448] to-[#071228] relative overflow-hidden">
+    <main className="min-h-screen bg-[#ecfdf5] relative overflow-hidden">
 
-      {/* Underwater light rays */}
+      {/* Green glows */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-0 left-[10%] w-[200px] h-[120vh] bg-gradient-to-b from-cyan-400/[0.04] to-transparent rotate-[15deg] origin-top" style={{animation: 'shimmer 6s ease-in-out infinite'}} />
-        <div className="absolute top-0 left-[30%] w-[150px] h-[100vh] bg-gradient-to-b from-sky-400/[0.03] to-transparent rotate-[8deg] origin-top" style={{animation: 'shimmer 8s ease-in-out infinite 1s'}} />
-        <div className="absolute top-0 left-[55%] w-[180px] h-[110vh] bg-gradient-to-b from-blue-400/[0.04] to-transparent rotate-[-10deg] origin-top" style={{animation: 'shimmer 7s ease-in-out infinite 2s'}} />
-        <div className="absolute top-0 left-[75%] w-[120px] h-[90vh] bg-gradient-to-b from-teal-400/[0.03] to-transparent rotate-[-5deg] origin-top" style={{animation: 'shimmer 9s ease-in-out infinite 0.5s'}} />
-        <div className="absolute top-0 left-[90%] w-[160px] h-[105vh] bg-gradient-to-b from-cyan-300/[0.03] to-transparent rotate-[12deg] origin-top" style={{animation: 'shimmer 7.5s ease-in-out infinite 3s'}} />
-      </div>
-
-      {/* Bubbles */}
-      <div className="bubble" style={{left: '5%', width: '8px', height: '8px', animationDuration: '12s', animationDelay: '0s'}} />
-      <div className="bubble" style={{left: '15%', width: '5px', height: '5px', animationDuration: '15s', animationDelay: '2s'}} />
-      <div className="bubble" style={{left: '25%', width: '12px', height: '12px', animationDuration: '18s', animationDelay: '1s'}} />
-      <div className="bubble" style={{left: '35%', width: '6px', height: '6px', animationDuration: '14s', animationDelay: '4s'}} />
-      <div className="bubble" style={{left: '45%', width: '10px', height: '10px', animationDuration: '16s', animationDelay: '3s'}} />
-      <div className="bubble" style={{left: '55%', width: '4px', height: '4px', animationDuration: '20s', animationDelay: '5s'}} />
-      <div className="bubble" style={{left: '65%', width: '14px', height: '14px', animationDuration: '22s', animationDelay: '0.5s'}} />
-      <div className="bubble" style={{left: '72%', width: '7px', height: '7px', animationDuration: '13s', animationDelay: '6s'}} />
-      <div className="bubble" style={{left: '82%', width: '9px', height: '9px', animationDuration: '17s', animationDelay: '2.5s'}} />
-      <div className="bubble" style={{left: '92%', width: '6px', height: '6px', animationDuration: '19s', animationDelay: '7s'}} />
-      <div className="bubble" style={{left: '10%', width: '3px', height: '3px', animationDuration: '25s', animationDelay: '8s'}} />
-      <div className="bubble" style={{left: '50%', width: '11px', height: '11px', animationDuration: '21s', animationDelay: '1.5s'}} />
-      <div className="bubble" style={{left: '80%', width: '5px', height: '5px', animationDuration: '16s', animationDelay: '9s'}} />
-      <div className="bubble" style={{left: '40%', width: '8px', height: '8px', animationDuration: '23s', animationDelay: '4.5s'}} />
-      <div className="bubble" style={{left: '60%', width: '15px', height: '15px', animationDuration: '24s', animationDelay: '0.2s'}} />
-
-      {/* Seaweed at bottom */}
-      <div className="fixed bottom-0 left-0 right-0 pointer-events-none overflow-hidden" style={{height: '120px'}}>
-        <svg className="absolute bottom-0 w-full opacity-20" viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path fill="#065f46" d="M0,120 L0,80 Q30,40 60,80 Q90,120 120,80 Q150,40 180,80 Q210,120 240,80 Q270,40 300,70 L300,120Z" style={{animation: 'sway 4s ease-in-out infinite'}}>
-          </path>
-          <path fill="#047857" d="M200,120 L200,60 Q230,20 260,60 Q290,100 320,60 Q350,20 380,60 Q410,100 440,70 L440,120Z" style={{animation: 'sway 5s ease-in-out infinite 0.5s'}}>
-          </path>
-          <path fill="#065f46" d="M400,120 L400,70 Q430,30 460,70 Q490,110 520,70 Q550,30 580,70 L580,120Z" style={{animation: 'sway 3.5s ease-in-out infinite 1s'}}>
-          </path>
-          <path fill="#047857" d="M550,120 L550,50 Q580,10 610,50 Q640,90 670,50 Q700,10 730,50 Q760,90 790,60 L790,120Z" style={{animation: 'sway 4.5s ease-in-out infinite 0.3s'}}>
-          </path>
-          <path fill="#065f46" d="M750,120 L750,65 Q780,25 810,65 Q840,105 870,65 Q900,25 930,65 L930,120Z" style={{animation: 'sway 5.5s ease-in-out infinite 0.8s'}}>
-          </path>
-          <path fill="#047857" d="M900,120 L900,55 Q930,15 960,55 Q990,95 1020,55 Q1050,15 1080,55 Q1110,95 1140,60 L1140,120Z" style={{animation: 'sway 4s ease-in-out infinite 1.2s'}}>
-          </path>
-          <path fill="#065f46" d="M1100,120 L1100,70 Q1130,30 1160,70 Q1190,110 1220,70 Q1250,30 1280,70 Q1310,110 1340,75 L1340,120Z" style={{animation: 'sway 3.8s ease-in-out infinite 0.6s'}}>
-          </path>
-          <path fill="#047857" d="M1300,120 L1300,60 Q1330,20 1360,60 Q1390,100 1420,60 L1440,50 L1440,120Z" style={{animation: 'sway 4.2s ease-in-out infinite 1.5s'}}>
-          </path>
-        </svg>
-        {/* Sandy bottom */}
-        <div className="absolute bottom-0 left-0 right-0 h-8 bg-gradient-to-t from-[#1a3a2a]/30 to-transparent" />
+        <div className="absolute top-[-200px] right-[-100px] w-[700px] h-[500px] rounded-full bg-emerald-400/15 blur-[120px]" />
+        <div className="absolute bottom-[-100px] left-[-50px] w-[500px] h-[400px] rounded-full bg-emerald-500/10 blur-[100px]" />
+        <div className="absolute top-[200px] left-[40%] w-[400px] h-[400px] rounded-full bg-cyan-400/10 blur-[100px]" />
       </div>
 
       {/* Nav */}
-      <nav className="fixed top-0 w-full z-50 bg-[#0b1d3a]/70 backdrop-blur-md border-b border-cyan-500/10">
-        <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-blue-500 flex items-center justify-center shadow-lg shadow-cyan-500/30">
-              <span className="text-white font-bold text-sm">B</span>
-            </div>
-            <span className="font-semibold text-lg tracking-tight text-white">BuildDock</span>
+      <nav className="relative z-10 max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <div className="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-black text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
+            B
           </div>
-          <div className="flex items-center gap-6">
-            <a href="#products" className="text-sm text-cyan-200/40 hover:text-cyan-200 transition-colors">Products</a>
-            <a href="#about" className="text-sm text-cyan-200/40 hover:text-cyan-200 transition-colors">About</a>
-            <a href="https://paubuilds.com" target="_blank" className="text-sm text-cyan-200/40 hover:text-cyan-200 transition-colors">Founder</a>
-          </div>
+          <span className="font-bold text-lg text-black">BuildDock</span>
+        </div>
+        <div className="flex items-center gap-6">
+          <a href="#products" className="text-sm text-black/40 hover:text-black transition font-medium">Products</a>
+          <a href="#about" className="text-sm text-black/40 hover:text-black transition font-medium">About</a>
+          <a href="https://paubuilds.com" target="_blank" className="text-sm text-white font-semibold px-4 py-2 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
+            Founder →
+          </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section className="relative pt-32 pb-20 px-6 z-10">
-        <div className="max-w-6xl mx-auto text-center">
-          <div className="animate-fade-in">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-xs text-cyan-300 mb-8 backdrop-blur-sm">
-              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
-              Shipping from the deep
-            </div>
-          </div>
-
-          <h1 className="text-5xl md:text-7xl font-bold tracking-tight animate-fade-in animate-fade-in-delay-1">
-            Where products<br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-300 to-teal-300">
-              ship.
-            </span>
-          </h1>
-
-          <p className="mt-6 text-lg md:text-xl text-sky-200/30 max-w-2xl mx-auto animate-fade-in animate-fade-in-delay-2">
-            A portfolio of software products — SaaS, apps, and tools — built and shipped by one person with AI.
-          </p>
-
-          <div className="mt-10 flex items-center justify-center gap-4 animate-fade-in animate-fade-in-delay-3">
-            <a href="#products" className="px-6 py-3 bg-gradient-to-r from-cyan-400 to-blue-500 text-white font-medium rounded-lg hover:from-cyan-300 hover:to-blue-400 transition-all text-sm shadow-lg shadow-cyan-500/30">
-              View Products →
-            </a>
-            <a href="https://x.com/paubuilds" target="_blank" className="px-6 py-3 bg-white/5 border border-cyan-400/20 text-cyan-100 font-medium rounded-lg hover:bg-cyan-500/10 transition-colors text-sm backdrop-blur-sm">
-              Follow the journey
-            </a>
-          </div>
+      <section className="relative z-10 max-w-5xl mx-auto px-6 pt-24 pb-16 text-center">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
+          <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
+          Shipping from the garage
+        </div>
+        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6 text-black">
+          Where products<br />
+          <span className="bg-clip-text text-transparent" style={{backgroundImage: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>ship.</span>
+        </h1>
+        <p className="text-lg text-black/40 max-w-xl mx-auto mb-10">
+          A portfolio of software products — SaaS, apps, and tools — built and shipped by one person with AI.
+        </p>
+        <div className="flex items-center justify-center gap-4">
+          <a href="#products" className="text-white font-semibold px-7 py-3.5 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 8px 30px rgba(37,99,235,0.35)'}}>
+            View Products →
+          </a>
+          <a href="https://twitter.com/paubuilds" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
+            Follow the journey
+          </a>
         </div>
       </section>
 
       {/* Stats */}
-      <section className="relative py-12 px-6 z-10">
-        <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+      <section className="relative z-10 max-w-5xl mx-auto px-6 py-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { n: "8+", l: "Products" },
             { n: "1", l: "Person" },
             { n: "50K+", l: "Lines of code" },
             { n: "∞", l: "Ambition" },
           ].map((s) => (
-            <div key={s.l} className="bg-white/[0.03] backdrop-blur-sm rounded-xl border border-cyan-400/10 p-5 text-center">
-              <div className="text-3xl font-bold text-white">{s.n}</div>
-              <div className="text-sm text-cyan-300/40 mt-1">{s.l}</div>
+            <div key={s.l} className="rounded-2xl p-6 text-center text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 10px 30px rgba(37,99,235,0.2)'}}>
+              <p className="text-3xl font-extrabold mb-1">{s.n}</p>
+              <p className="text-sm text-white/60">{s.l}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* Products — Coming Soon */}
-      <section id="products" className="relative py-20 px-6 z-10">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Products</h2>
-          <p className="text-sky-200/30 mb-8 max-w-xl mx-auto">Something is brewing in the deep. Products will surface soon.</p>
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-sm text-cyan-300/70 backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
+      <section id="products" className="relative z-10 max-w-5xl mx-auto px-6 py-16">
+        <div className="text-center">
+          <h2 className="text-3xl font-bold mb-4 text-black">Products</h2>
+          <p className="text-black/40 mb-6">Something is cooking. Products will be revealed soon.</p>
+          <div className="inline-flex items-center gap-2 text-white px-4 py-2 rounded-full text-sm font-semibold" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
+            <span className="w-2 h-2 bg-white/50 rounded-full animate-pulse" />
             Coming soon
           </div>
         </div>
       </section>
 
       {/* About */}
-      <section id="about" className="relative py-20 px-6 z-10">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">One person.<br />Multiple products.<br />Zero excuses.</h2>
-            <p className="text-sky-200/30 leading-relaxed mb-4">
-              BuildDock is the studio behind everything I ship. Every product starts with a real problem,
-              gets built with AI-assisted development, and ships as fast as possible.
-            </p>
-            <p className="text-sky-200/30 leading-relaxed mb-4">
-              I&apos;m Pau García — 20 years old, studying law in Barcelona, building software on the side.
-              I believe the barrier to building has never been lower, and the only thing stopping most people is starting.
-            </p>
-            <p className="text-sky-200/30 leading-relaxed">
-              I document everything — the wins, the failures, the numbers. If you&apos;re building too, let&apos;s connect.
-            </p>
-            <div className="flex items-center gap-4 mt-8">
-              <a href="https://x.com/paubuilds" target="_blank" className="text-sm text-cyan-400/60 hover:text-cyan-300 transition-colors">𝕏 Twitter</a>
-              <span className="text-cyan-500/20">·</span>
-              <a href="https://paubuilds.com" target="_blank" className="text-sm text-cyan-400/60 hover:text-cyan-300 transition-colors">Portfolio</a>
-              <span className="text-cyan-500/20">·</span>
-              <a href="https://github.com/paubuilds" target="_blank" className="text-sm text-cyan-400/60 hover:text-cyan-300 transition-colors">GitHub</a>
+      <section id="about" className="relative z-10 max-w-5xl mx-auto px-6 py-16">
+        <div className="rounded-3xl p-8 md:p-12 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 10px 30px rgba(37,99,235,0.2)'}}>
+          <h2 className="text-3xl font-bold mb-6">One person. Multiple products. Zero excuses.</h2>
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="space-y-4 text-white/70">
+              <p>
+                BuildDock is the studio behind everything I ship. Every product starts with a real problem,
+                gets built with AI-assisted development, and ships as fast as possible.
+              </p>
+              <p>
+                I&apos;m Pau García — 20 years old, studying law in Barcelona, building software on the side.
+                I believe the barrier to building has never been lower, and the only thing stopping most people is starting.
+              </p>
+              <p>
+                I document everything — the wins, the failures, the numbers. If you&apos;re building too, let&apos;s connect.
+              </p>
             </div>
-          </div>
-          <div className="flex justify-center">
-            <div className="w-64 h-64 rounded-2xl bg-gradient-to-br from-cyan-400/20 via-blue-500/20 to-teal-400/20 border border-cyan-400/15 flex items-center justify-center backdrop-blur-sm shadow-2xl shadow-cyan-500/10">
-              <span className="text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-cyan-300 to-blue-400">
-                BD
-              </span>
+            <div>
+              <h3 className="font-bold mb-4">Stack</h3>
+              <div className="flex flex-wrap gap-2">
+                {['React Native', 'Next.js', 'TypeScript', 'Python', 'Supabase', 'Stripe', 'AI/LLMs', 'Expo', 'Tailwind', 'Node.js', 'Vercel'].map(t => (
+                  <span key={t} className="bg-white/15 text-white/80 px-3 py-1.5 rounded-full text-sm font-medium">{t}</span>
+                ))}
+              </div>
+              <div className="flex items-center gap-4 mt-8">
+                <a href="https://x.com/paubuilds" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
+                <span className="text-white/20">·</span>
+                <a href="https://paubuilds.com" target="_blank" className="text-sm text-white/60 hover:text-white transition">Portfolio</a>
+                <span className="text-white/20">·</span>
+                <a href="https://github.com/paubuilds" target="_blank" className="text-sm text-white/60 hover:text-white transition">GitHub</a>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="relative py-8 px-6 border-t border-cyan-500/10 z-10">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
-          <span className="text-sm text-cyan-200/15">© 2026 BuildDock</span>
-          <span className="text-sm text-cyan-200/15">Built from the deep 🌊</span>
-        </div>
+      <footer className="relative z-10 border-t border-black/5 py-8 text-center text-sm text-black/30">
+        <p>© 2026 BuildDock. Building from Spain 🇪🇸</p>
       </footer>
     </main>
   );
