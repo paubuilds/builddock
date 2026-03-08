@@ -41,7 +41,7 @@ export default function Home() {
           <a href="#products" className="text-white font-semibold px-7 py-3.5 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 8px 30px rgba(37,99,235,0.35)'}}>
             View Products →
           </a>
-          <a href="https://twitter.com/paublds" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
+          <a href="https://x.com/builddock" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
             Follow the journey
           </a>
         </div>
@@ -120,7 +120,7 @@ export default function Home() {
                 <li>→ If it doesn&apos;t make money, it&apos;s a hobby</li>
               </ul>
               <div className="flex items-center gap-4 mt-8">
-                <a href="https://x.com/paublds" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
+                <a href="https://x.com/builddock" target="_blank" className="text-sm text-white/60 hover:text-white transition">𝕏 Twitter</a>
                 <span className="text-white/20">·</span>
                 <a href="https://paubuilds.com" target="_blank" className="text-sm text-white/60 hover:text-white transition">Meet the founder</a>
                 <span className="text-white/20">·</span>
