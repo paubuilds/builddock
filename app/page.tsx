@@ -15,9 +15,9 @@ export default function Home() {
           <img src="/logo.png" alt="BuildDock" className="w-9 h-9 object-contain" />
           <span className="font-bold text-lg text-black">BuildDock</span>
         </div>
-        <div className="flex items-center gap-6">
-          <a href="#products" className="text-sm text-black/40 hover:text-black transition font-medium">Products</a>
-          <a href="#about" className="text-sm text-black/40 hover:text-black transition font-medium">About</a>
+        <div className="flex items-center gap-4 md:gap-6">
+          <a href="#products" className="hidden md:inline text-sm text-black/40 hover:text-black transition font-medium">Products</a>
+          <a href="#about" className="hidden md:inline text-sm text-black/40 hover:text-black transition font-medium">About</a>
           <a href="https://paubuilds.com" target="_blank" className="text-sm text-white font-semibold px-4 py-2 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
             Founder →
           </a>
