@@ -12,7 +12,7 @@ export default function Home() {
       {/* Nav */}
       <nav className="relative z-10 max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <img src="/logo.jpg" alt="BuildDock" className="w-9 h-9 rounded-lg object-contain" />
+          <img src="/logo.png" alt="BuildDock" className="w-9 h-9 object-contain" />
           <span className="font-bold text-lg text-black">BuildDock</span>
         </div>
         <div className="flex items-center gap-6">
