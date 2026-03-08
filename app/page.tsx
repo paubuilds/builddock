@@ -10,7 +10,7 @@ export default function Home() {
       </div>
 
       {/* Nav */}
-      <nav className="relative z-10 max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
+      <nav className="relative z-10 max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <img src="/logo.png" alt="BuildDock" className="w-9 h-9 object-contain" />
           <span className="font-bold text-lg text-black">BuildDock</span>
@@ -25,7 +25,7 @@ export default function Home() {
       </nav>
 
       {/* Hero */}
-      <section className="relative z-10 max-w-5xl mx-auto px-6 pt-24 pb-16 text-center">
+      <section className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-16 text-center">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-8 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
           <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
           Shipping from the garage
@@ -48,7 +48,7 @@ export default function Home() {
       </section>
 
       {/* Stats */}
-      <section className="relative z-10 max-w-5xl mx-auto px-6 py-12">
+      <section className="relative z-10 max-w-7xl mx-auto px-6 py-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { n: "8+", l: "Products" },
@@ -65,7 +65,7 @@ export default function Home() {
       </section>
 
       {/* Products — Coming Soon */}
-      <section id="products" className="relative z-10 max-w-5xl mx-auto px-6 py-16">
+      <section id="products" className="relative z-10 max-w-7xl mx-auto px-6 py-16">
         <div className="text-center">
           <h2 className="text-3xl font-bold mb-4 text-black">Products</h2>
           <p className="text-black/40 mb-6">Something is cooking. Products will be revealed soon.</p>
@@ -77,7 +77,7 @@ export default function Home() {
       </section>
 
       {/* About */}
-      <section id="about" className="relative z-10 max-w-5xl mx-auto px-6 py-16">
+      <section id="about" className="relative z-10 max-w-7xl mx-auto px-6 py-16">
         <div className="rounded-3xl p-8 md:p-12 text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 10px 30px rgba(37,99,235,0.2)'}}>
           <h2 className="text-3xl font-bold mb-6">One person. Multiple products. Zero excuses.</h2>
           <div className="grid md:grid-cols-2 gap-8">
