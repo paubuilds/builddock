@@ -18,8 +18,8 @@ export default function Home() {
         <div className="flex items-center gap-4 md:gap-6">
           <a href="#products" className="hidden md:inline text-sm text-black/40 hover:text-black transition font-medium">Products</a>
           <a href="#about" className="hidden md:inline text-sm text-black/40 hover:text-black transition font-medium">About</a>
-          <a href="https://paubuilds.com" target="_blank" className="text-sm text-white font-semibold px-4 py-2 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
-            Founder →
+          <a href="https://paubuilds.com" target="_blank" className="text-sm text-white font-semibold px-4 py-2 rounded-full transition hover:opacity-90 whitespace-nowrap" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)'}}>
+            Founder&nbsp;→
           </a>
         </div>
       </nav>
@@ -37,12 +37,12 @@ export default function Home() {
         <p className="text-lg text-black/40 max-w-xl mx-auto mb-10">
           A portfolio of software products — SaaS, apps, and tools — built and shipped by one person with AI.
         </p>
-        <div className="flex items-center justify-center gap-4">
-          <a href="#products" className="text-white font-semibold px-7 py-3.5 rounded-full transition hover:opacity-90" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 8px 30px rgba(37,99,235,0.35)'}}>
-            View Products →
+        <div className="flex items-center justify-center gap-4 flex-wrap">
+          <a href="#products" className="text-white font-semibold px-7 py-3.5 rounded-full transition hover:opacity-90 whitespace-nowrap" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 8px 30px rgba(37,99,235,0.35)'}}>
+            View&nbsp;Products&nbsp;→
           </a>
-          <a href="https://x.com/builddock" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black">
-            Follow the journey
+          <a href="https://x.com/builddock" target="_blank" className="font-semibold px-7 py-3.5 rounded-full transition border border-black/10 bg-white/50 hover:bg-white/80 text-black/60 hover:text-black whitespace-nowrap">
+            Follow&nbsp;the&nbsp;journey
           </a>
         </div>
       </section>
