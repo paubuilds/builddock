@@ -47,20 +47,30 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats */}
+      {/* What we do */}
       <section className="relative z-10 max-w-7xl mx-auto px-6 py-12">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {[
-            { n: "8+", l: "Products" },
-            { n: "1", l: "Person" },
-            { n: "50K+", l: "Lines of code" },
-            { n: "∞", l: "Ambition" },
-          ].map((s) => (
-            <div key={s.l} className="rounded-2xl p-6 text-center text-white" style={{background: 'linear-gradient(135deg, #2563eb, #3b82f6, #06b6d4, #22d3ee)', boxShadow: '0 10px 30px rgba(37,99,235,0.2)'}}>
-              <p className="text-3xl font-extrabold mb-1">{s.n}</p>
-              <p className="text-sm text-white/60">{s.l}</p>
+        <div className="grid md:grid-cols-3 gap-4">
+          <div className="rounded-2xl p-6 bg-white/60 backdrop-blur-sm border border-black/5">
+            <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style={{background: 'rgba(37,99,235,0.1)'}}>
+              <svg className="w-5 h-5 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
             </div>
-          ))}
+            <h3 className="font-bold text-black mb-1">Ship Fast</h3>
+            <p className="text-sm text-black/40">From idea to live product in days, not months. AI-powered development, one person.</p>
+          </div>
+          <div className="rounded-2xl p-6 bg-white/60 backdrop-blur-sm border border-black/5">
+            <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style={{background: 'rgba(6,182,212,0.1)'}}>
+              <svg className="w-5 h-5 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>
+            </div>
+            <h3 className="font-bold text-black mb-1">Real Problems</h3>
+            <p className="text-sm text-black/40">Every product solves a problem that real people have. No solutions looking for problems.</p>
+          </div>
+          <div className="rounded-2xl p-6 bg-white/60 backdrop-blur-sm border border-black/5">
+            <div className="w-10 h-10 rounded-xl flex items-center justify-center mb-3" style={{background: 'rgba(16,185,129,0.1)'}}>
+              <svg className="w-5 h-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 className="font-bold text-black mb-1">Revenue First</h3>
+            <p className="text-sm text-black/40">If it doesn&apos;t make money, it&apos;s a hobby. Every product is built to generate real revenue.</p>
+          </div>
         </div>
       </section>
 
